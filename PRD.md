@@ -56,7 +56,13 @@ Phases are the build order: an agent picks the earliest unserved requirement fir
 - FR5: Alerting rules for service availability
 - FR6: Helm deployment onto fleet-infra
 
-### 4.4 Non-functional
+### 4.4 Phase 4 — All three signals and fleet events
+
+- FR7: Traces are stored and searchable in a trace backend (Grafana Tempo), not dropped by the `debug` exporter ([#23](https://github.com/bamr87/fleet-observe/issues/23))
+- FR8: A logs pipeline carries OTLP logs to a queryable store (Loki, or the hub's ELK kit; decided by ADR) ([#21](https://github.com/bamr87/fleet-observe/issues/21))
+- FR9: The hub's fleet activity log events (`FLEET_ACTIVITY_ENDPOINT`) are ingested and shown on a Fleet activity dashboard ([#22](https://github.com/bamr87/fleet-observe/issues/22))
+
+### 4.5 Non-functional
 
 - NFR1: CI (`.github/workflows/ci.yml`, the fleet standard gate) passes on every PR.
 - NFR2: No secrets or credentials are committed; configuration comes from environment variables.
@@ -77,6 +83,9 @@ Every user-facing capability has a stable id in the feature catalog [`features/f
 | [FOBS-006](features/features.yml) | Helm deployment onto fleet-infra | planned | [`PRD.md`](PRD.md) | FR6 |
 | [FOBS-007](features/features.yml) | Standard CI gate | shipped | [`.github/workflows/ci.yml`](.github/workflows/ci.yml) | NFR1 |
 | [FOBS-008](features/features.yml) | Missions in constitution §1 | planned | [`docs/constitution.md`](docs/constitution.md) | §1.1 |
+| [FOBS-009](features/features.yml) | Trace backend (Grafana Tempo) | planned | [`PRD.md`](PRD.md) | FR7 |
+| [FOBS-010](features/features.yml) | Logs pipeline over OTLP | planned | [`PRD.md`](PRD.md) | FR8 |
+| [FOBS-011](features/features.yml) | Fleet activity log ingest and dashboard | planned | [`PRD.md`](PRD.md) | FR9 |
 
 **Requirement → feature trace**
 
@@ -90,4 +99,7 @@ Every user-facing capability has a stable id in the feature catalog [`features/f
 | FR6 | FOBS-006 |
 | NFR1 | FOBS-007 |
 | §1.1 | FOBS-008 |
+| FR7 | FOBS-009 |
+| FR8 | FOBS-010 |
+| FR9 | FOBS-011 |
 <!-- features:end -->
