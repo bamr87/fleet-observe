@@ -86,3 +86,33 @@ features:
     prd: ["§1.1"]
     surface: docs
     docs: "docs/constitution.md"
+  - id: FOBS-009
+    title: "Trace backend (Grafana Tempo)"
+    description: "Traces from the collector are stored in Grafana Tempo and searchable in Grafana, with span-derived RED metrics (issue #23)."
+    implemented: false
+    status: planned
+    prd: [FR7]
+    surface: infra
+    docs: PRD.md
+    tags: [phase-4]
+    date: 2026-11-29
+  - id: FOBS-010
+    title: "Logs pipeline over OTLP"
+    description: "An OTLP logs pipeline to a queryable store (Loki or the hub's ELK kit, chosen by ADR), correlated with traces (issue #21)."
+    implemented: false
+    status: planned
+    prd: [FR8]
+    surface: infra
+    docs: PRD.md
+    tags: [phase-4]
+    date: 2026-11-29
+  - id: FOBS-011
+    title: "Fleet activity log ingest and dashboard"
+    description: "Ingests the hub's fleet_event batches (FLEET_ACTIVITY_ENDPOINT), counts them per bot, repo, type and outcome, and shows them on a Fleet activity dashboard (issue #22)."
+    implemented: false
+    status: planned
+    prd: [FR9]
+    surface: infra
+    docs: PRD.md
+    tags: [phase-4]
+    date: 2026-11-29
