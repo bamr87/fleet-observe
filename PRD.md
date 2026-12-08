@@ -77,12 +77,12 @@ Every user-facing capability has a stable id in the feature catalog [`features/f
 | --- | --- | --- | --- | --- |
 | [FOBS-001](features/features.yml) | docker compose stack (otel-collector, prometheus, grafana) | shipped | [`compose.yml`](compose.yml) · [`README.md`](README.md) | FR1 |
 | [FOBS-002](features/features.yml) | Prometheus scrapes the collector's own metrics | planned | [`PRD.md`](PRD.md) | FR2 |
-| [FOBS-003](features/features.yml) | Grafana datasource and a fleet overview dashboard provisioned from fil | planned | [`PRD.md`](PRD.md) | FR3 |
+| [FOBS-003](features/features.yml) | Grafana datasource and a fleet overview dashboard provisioned from files | planned | [`PRD.md`](PRD.md) | FR3 |
 | [FOBS-004](features/features.yml) | OTLP instrumentation guide and example for a fleet service | planned | [`PRD.md`](PRD.md) | FR4 |
 | [FOBS-005](features/features.yml) | Alerting rules for service availability | planned | [`PRD.md`](PRD.md) | FR5 |
 | [FOBS-006](features/features.yml) | Helm deployment onto fleet-infra | planned | [`PRD.md`](PRD.md) | FR6 |
 | [FOBS-007](features/features.yml) | Standard CI gate | shipped | [`.github/workflows/ci.yml`](.github/workflows/ci.yml) | NFR1 |
-| [FOBS-008](features/features.yml) | Missions in constitution §1 | planned | [`docs/constitution.md`](docs/constitution.md) | §1.1 |
+| [FOBS-008](features/features.yml) | Missions in constitution §1 | shipped | [`docs/constitution.md`](docs/constitution.md) | §1.1 |
 | [FOBS-009](features/features.yml) | Trace backend (Grafana Tempo) | planned | [`PRD.md`](PRD.md) | FR7 |
 | [FOBS-010](features/features.yml) | Logs pipeline over OTLP | planned | [`PRD.md`](PRD.md) | FR8 |
 | [FOBS-011](features/features.yml) | Fleet activity log ingest and dashboard | planned | [`PRD.md`](PRD.md) | FR9 |
