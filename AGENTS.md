@@ -60,6 +60,6 @@ Member of the bamr87 fleet. The standards live in the hub: <https://github.com/b
 
 ## Standard deviations
 
-none
+- UPS-QA-41 waived until 2027-12-31: `.github/dependabot.yml` adds a `docker-compose` entry beside `github-actions`, because `compose.yml` pins its third-party images on purpose and nothing else bumps them (#15).
 <!-- Or one line per waived row, matching .github/sdlc.yml `deviations:`:
 - UPS-WORK-07 waived until 2027-01-01: reason -->
