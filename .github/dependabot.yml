@@ -2,6 +2,13 @@
 # grouped, `ci` commit prefix. No package ecosystems: the fleet installs latest
 # (docs/DEPENDENCIES.md), which makes them redundant. This is also what moves
 # callers of the hub's reusable workflows from one tag to the next (UPS-WORK-10).
+#
+# Deviation (UPS-QA-41, .github/sdlc.yml `deviations:`, AGENTS.md "Standard
+# deviations"): the `docker-compose` entry below. This repo pins its three
+# third-party images on purpose (tags live only in compose.yml), and the hub's
+# `images:` block leaves such images to the repo, so nothing else bumps them
+# (#15). Ungrouped on purpose: one PR per image, so each major bump is its own
+# reviewable change that CI's `build` job (validate.sh, smoke.sh) proves.
 version: 2
 updates:
   - package-ecosystem: "github-actions"
@@ -18,3 +25,13 @@ updates:
       github-actions:
         patterns:
           - "*"
+  - package-ecosystem: "docker-compose"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 3
+    commit-message:
+      prefix: "chore"
+      include: "scope"
+    labels: ["chore", "security"]

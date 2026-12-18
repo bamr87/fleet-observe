@@ -16,4 +16,7 @@ modules:
 adr_path: docs/adr
 release:
   type: simple
-deviations: []
+deviations:
+  - id: UPS-QA-41
+    reason: "compose.yml pins its third-party images (Grafana, Prometheus, the OTel collector) on purpose and the hub's images: block leaves them to the repo, so a Dependabot docker-compose entry is the only thing that proposes their bumps (#15)."
+    until: "2027-12-31"
