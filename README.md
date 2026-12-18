@@ -1,5 +1,7 @@
 # fleet-observe
 
+> **Retired (2026-12-18).** The fleet's observability has one home: the hub's plane, [`tools/observability/`](https://github.com/bamr87/bamr87/tree/main/tools/observability) with `tools/dash observe` and [docs/OBSERVABILITY.md](https://github.com/bamr87/bamr87/blob/main/docs/OBSERVABILITY.md), which already runs the OpenTelemetry Collector, Prometheus and Grafana this repo set out to build, plus Logstash, Elasticsearch and Kibana. This repository stays as history and is archived (hub constitution § 36.6, amendment flow-first). Its two ideas worth keeping, the loopback-only port guard (`scripts/check_compose.py`) and the OTLP-reaches-Prometheus smoke test (`scripts/smoke.sh`), are carried to the hub as follow-up issues.
+
 > fleet-observe's direction is to become the ultimate open home for all things fleet observability: data, tools, resources and transparency, with OpenTelemetry, Prometheus and Grafana wired for every fleet service, for everyone ([constitution](docs/constitution.md) §1).
 
 Metrics, traces and dashboards for the whole fleet from one compose file, ready to move onto the fleet-infra cluster.
