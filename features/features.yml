@@ -29,7 +29,7 @@ features:
     tags: [phase-1]
     date: 2026-10-28
   - id: FOBS-003
-    title: "Grafana datasource and a fleet overview dashboard provisioned from fil"
+    title: "Grafana datasource and a fleet overview dashboard provisioned from files"
     description: "Grafana datasource and a fleet overview dashboard provisioned from files."
     implemented: false
     status: planned
@@ -81,8 +81,8 @@ features:
   - id: FOBS-008
     title: "Missions in constitution §1"
     description: "Three product missions under one direction statement, ratified through amendment 0002."
-    implemented: false
-    status: planned
+    implemented: true
+    status: shipped
     prd: ["§1.1"]
     surface: docs
     docs: "docs/constitution.md"
